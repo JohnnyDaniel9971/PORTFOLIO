@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Johnny Daniel Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+html{
+scroll-behavior:smooth;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins;
+}
+
+body{
+background:linear-gradient(135deg,#141e30,#243b55);
+color:white;
+}
+
+nav{
+position:fixed;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 80px;
+background:rgba(0,0,0,0.4);
+backdrop-filter:blur(10px);
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-size:15px;
+}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:55px;
+}
+
+.highlight{
+color:#00eaff;
+}
+
+section{
+padding:100px 80px;
+text-align:center;
+}
+
+.skills{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:30px;
+margin-top:40px;
+}
+
+.card{
+width:240px;
+padding:30px;
+background:rgba(255,255,255,0.1);
+border-radius:20px;
+backdrop-filter:blur(10px);
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.05);
+}
+
+.projects{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:30px;
+margin-top:40px;
+}
+
+.project{
+width:260px;
+height:160px;
+background:#00eaff;
+border-radius:15px;
+display:flex;
+align-items:center;
+justify-content:center;
+color:black;
+font-weight:600;
+transition:0.4s;
+}
+
+.project:hover{
+transform:scale(1.1);
+}
+
+footer{
+background:black;
+padding:20px;
+text-align:center;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<h2>Johnny Daniel</h2>
+
+<div>
+
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+
+</div>
+
+</nav>
+
+<div class="hero" id="home">
+
+<h1>Hello I'm <span class="highlight">Johnny Daniel</span></h1>
+
+<p id="typing"></p>
+
+</div>
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<p style="max-width:700px;margin:auto;margin-top:20px;line-height:1.6;">
+
+I am a freelancer with skills in website development, MS Office work, data entry,
+video editing and photo editing. I help businesses and individuals complete
+their digital work professionally and efficiently.
+
+</p>
+
+</section>
+
+<section id="skills">
+
+<h2>My Skills</h2>
+
+<div class="skills">
+
+<div class="card">
+<h3>Website Development</h3>
+<p>HTML CSS responsive websites</p>
+</div>
+
+<div class="card">
+<h3>Data Entry</h3>
+<p>Excel Word typing work</p>
+</div>
+
+<div class="card">
+<h3>MS Office</h3>
+<p>Word Excel PowerPoint</p>
+</div>
+
+<div class="card">
+<h3>Video Editing</h3>
+<p>Short videos editing</p>
+</div>
+
+<div class="card">
+<h3>Photo Editing</h3>
+<p>Creative social media designs</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="projects">
+
+<div class="project">Business Website</div>
+<div class="project">Portfolio Website</div>
+<div class="project">Landing Page</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<p style="margin-top:20px">
+
+Email: johnnydaniel1211@gmail.com  
+<br><br>
+Phone: +91 8595254081
+
+</p>
+
+</section>
+
+<footer>
+
+© 2026 Johnny Daniel Portfolio
+
+</footer>
+
+<script>
+
+const text = "Freelancer | Web Developer | Digital Services";
+let i = 0;
+
+function typing(){
+
+if(i < text.length){
+
+document.getElementById("typing").innerHTML += text.charAt(i);
+
+i++;
+
+setTimeout(typing,80);
+
+}
+
+}
+
+typing();
+
+</script>
+
+</body>
+</html>
